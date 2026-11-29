@@ -1,3 +1,14 @@
+import mods.nei.NEI;
+
+recipes.remove(<exastris:sieve_automatic>);
+recipes.remove(<exastris:hammer_automatic>);
+recipes.remove(<exastris:SieveUpgradeItem>);
+recipes.remove(<exastris:SieveUpgradeItem:1>);
+NEI.hide(<exastris:sieve_automatic>);
+NEI.hide(<exastris:hammer_automatic>);
+NEI.hide(<exastris:SieveUpgradeItem>);
+NEI.hide(<exastris:SieveUpgradeItem:1>);
+
 // ==========================================
 // CRUCIBLE
 // ==========================================
