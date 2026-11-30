@@ -18,8 +18,8 @@ make_buildings=1
 #default towers
 tower_rule=0,100,PRESERVE
 default_tower_weight=0
-spawner_rule=0,100,330,330,330,316,316
-chest_rule=0,15,309,309,309,310
+spawner_rule=0,100,mob_spawner-0-Villager,mob_spawner-0-Villager,mob_spawner-0-Villager,mob_spawner-0-Ghast,mob_spawner-0-Ghast
+chest_rule=0,15,chest-0-EASY,chest-0-EASY,chest-0-EASY,chest-0-MEDIUM
 circular_probability=0.0
 square_min_height=0
 square_max_height=0

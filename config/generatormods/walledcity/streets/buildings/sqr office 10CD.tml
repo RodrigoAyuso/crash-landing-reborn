@@ -18,7 +18,7 @@ preserve_plants=0
 
 rule1=0,100,PRESERVE
 rule2=0,100,MineFactoryReloaded:stone-10
-rule3=0,100,mob_spawner-0-EASY,mob_spawner-0-PigZombie,mob_spawner-0-PigZombie,mob_spawner-0-Blaze
+rule3=0,100,mob_spawner-0-HARD
 rule4=0,100,chisel:factoryblock-14,chisel:factoryblock-14,chisel:factoryblock-14,chisel:factoryblock-14,chisel:factoryblock
 rule5=0,100,chisel:factoryblock-12
 rule6=0,50,chest-0-HARD

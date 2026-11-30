@@ -20,7 +20,7 @@ rule1=0,100,MineFactoryReloaded:stone-10
 rule2=0,100,PRESERVE
 rule3=0,100,chisel:factoryblock-4
 rule4=0,100,OpenBlocks:elevator
-rule5=0,66,mob_spawner-0-EASY,mob_spawner-0-PigZombie,mob_spawner-0-PigZombie,mob_spawner-0-Blaze
+rule5=0,66,mob_spawner-0-HARD
 rule6=0,100,chisel:factoryblock-6
 rule7=0,75,BigReactors:BRReactorPart,rockdigger:reactorCasing rusted,rockdigger:reactorCasing rusted,rockdigger:reactorCasing rusted,rockdigger:reactorCasing rusted
 rule8=0,100,BigReactors:BRReactorPart-5,rockdigger:reactorCasing rusted,rockdigger:reactorCasing rusted,rockdigger:reactorCasing rusted,rockdigger:reactorCasing rusted
@@ -44,7 +44,7 @@ rule25=0,100,BigReactors:BRTurbinePart-2,rockdigger:Turbinehousingrusted,rockdig
 rule26=0,66,BigReactors:BRMultiblockGlass-1
 rule27=0,100,BigReactors:BRTurbineRotorPart-0
 rule28=0,100,chisel:tyrian-4
-rule29=0,75,chest-0-TOWER
+rule29=0,75,mob_spawner-0-Blaze
 rule30=0,100,ExtraUtilities:decorativeBlock2-10
 rule31=0,100,chest-0-HARD
 

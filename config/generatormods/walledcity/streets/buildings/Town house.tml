@@ -18,10 +18,10 @@ preserve_plants=0
 
 rule1=0,100,chisel:factoryblock-4
 rule2=0,100,OpenBlocks:elevator
-rule3=0,100,mob_spawner-0-EASY,mob_spawner-0-EASY,mob_spawner-0-EASY,mob_spawner-0-EASY,mob_spawner-0-EASY,mob_spawner-0-EASY,mob_spawner-0-HARD,mob_spawner-0-HARD,chest-0-MEDIUM,chest-0-TOWER,mob_spawner-0-PigZombie,mob_spawner-0-PigZombie,mob_spawner-0-Blaze
+rule3=0,100,mob_spawner-0-HARD,mob_spawner-0-HARD,mob_spawner-0-HARD,mob_spawner-0-HARD,mob_spawner-0-HARD,mob_spawner-0-HARD,mob_spawner-0-PigZombie,mob_spawner-0-PigZombie,mob_spawner-0-Enderman,mob_spawner-0-Blaze
 rule4=0,100,chisel:factoryblock-14,chisel:factoryblock-14,chisel:factoryblock-14,chisel:factoryblock-14,chisel:factoryblock
 rule5=0,95,chisel:fantasyblock-2,chisel:fantasyblock-2,chisel:fantasyblock-2,chisel:fantasyblock-2,chisel:fantasyblock-2,chisel:fantasyblock-2,chisel:fantasyblock-2,chisel:fantasyblock-1,chisel:fantasyblock-1,chisel:fantasyblock
-rule6=0,100,minecraft:gold_block
+rule6=0,100,minecraft:air
 rule7=0,100,BiblioCraft:BiblioSeats-1
 rule8=0,100,BiblioCraft:BiblioTable-1,BiblioCraft:BiblioTable-1,BiblioCraft:BiblioTable-1,BiblioCraft:BiblioTable-1,BiblioCraft:BiblioTable-1,BiblioCraft:BiblioTable-1,BiblioCraft:BiblioTable-1,BiblioCraft:BiblioTable-1,chest-0-HARD
 rule9=0,100,chisel:marble-2
@@ -32,7 +32,7 @@ rule13=0,100,ThermalExpansion:Rockwool
 rule14=0,100,chisel:iron_bars-3
 rule15=0,100,MineFactoryReloaded:stone,MineFactoryReloaded:stone,MineFactoryReloaded:stone,MineFactoryReloaded:stone-8,MineFactoryReloaded:stone-2
 rule16=0,65,BiblioCraft:BiblioStuffs
-rule17=0,65,minecraft:flower_pot
+rule17=0,65,minecraft:flower_pot-10
 
 
 

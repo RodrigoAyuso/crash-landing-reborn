@@ -17,7 +17,7 @@ preserve_plants=0
 
 
 rule1=0,100,PRESERVE
-rule2=0,75,mob_spawner-0-EASY,mob_spawner-0-EASY,mob_spawner-0-EASY,mob_spawner-0-EASY,mob_spawner-0-EASY,mob_spawner-0-EASY,mob_spawner-0-HARD,mob_spawner-0-HARD,chest-0-MEDIUM,chest-0-TOWER,mob_spawner-0-PigZombie,mob_spawner-0-PigZombie,mob_spawner-0-Blaze
+rule2=0,75,mob_spawner-0-HARD,mob_spawner-0-HARD,mob_spawner-0-HARD,mob_spawner-0-HARD,mob_spawner-0-HARD,mob_spawner-0-HARD,mob_spawner-0-PigZombie,mob_spawner-0-PigZombie,mob_spawner-0-Enderman,mob_spawner-0-Blaze
 rule3=0,100,chisel:stonebricksmooth-4
 rule4=0,66,chest-0-HARD,chest-0-HARD,chest-0-HARD
 rule5=0,100,chisel:stonebricksmooth-7,chisel:mossy_cobblestone-15,chisel:stonebricksmooth-8
@@ -50,7 +50,7 @@ rule31=0,100,chisel:glass-9
 rule32=0,100,chisel:marble_slab-14,chisel:marble_slab-14,chisel:limestone_slab-13,chisel:limestone_slab-13,chisel:limestone_slab-13,chisel:limestone_slab-13,chisel:limestone_slab-13,chisel:limestone_slab-13,chisel:limestone_slab-13
 rule33=0,100,chisel:fantasyblock-7
 rule34=0,66,TConstruct:GlassBlock.StainedClear-3
-rule35=0,100,minecraft:flower_pot
+rule35=0,100,minecraft:flower_pot-10
 rule36=0,50,BiblioCraft:BiblioTable-1
 rule37=0,50,BiblioCraft:BiblioSeats-1
 rule38=0,100,chisel:iron_bars-7

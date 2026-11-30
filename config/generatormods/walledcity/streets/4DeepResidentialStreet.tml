@@ -5,7 +5,7 @@ max_leveling=10
 max_cut_in=10
 merge_walls=1
 
-building_templates=aptRD4.tml,aptR4.tml,hi rise4DR.tml,hi rise4R.tml,rnd office4DR.tml,rnd office4R.tml,sqr office4DR.tml,sqr office4R.tml,gov4DR.tml,gov4R.tml,tcon4DR.tml,tcon4R.tml,subway4DR.tml,subway4R.tml,store4R.tml,store4RD.tml,diner4R.tml,diner4RD.tml,restaurant4RD.tml
+building_templates=aptRD4.tml,aptR4.tml,hi rise4DR.tml,hi rise4R.tml,rnd office4DR.tml,rnd office4R.tml,sqr office4DR.tml,sqr office4R.tml,gov4DR.tml,gov4R.tml,tcon4DR.tml,tcon4R.tml,subway4DR.tml,subway4R.tml,store4R.tml,store4RD.tml,diner4R.tml,diner4RD.tml
 biomes=ALL                              
 walk_height=1
 min_length=50
@@ -18,8 +18,8 @@ make_buildings=1
 #default towers
 tower_rule=0,100,PRESERVE
 default_tower_weight=0
-spawner_rule=0,100,330,330,330,316,316
-chest_rule=0,15,309,309,309,310
+spawner_rule=0,100,mob_spawner-0-Villager,mob_spawner-0-Villager,mob_spawner-0-Villager,mob_spawner-0-Ghast,mob_spawner-0-Ghast
+chest_rule=0,15,chest-0-EASY,chest-0-EASY,chest-0-EASY,chest-0-MEDIUM
 circular_probability=0.0
 square_min_height=0
 square_max_height=0

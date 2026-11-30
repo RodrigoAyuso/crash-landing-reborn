@@ -29,7 +29,7 @@ rule10=0,100,BiblioCraft:BiblioDesk
 rule11=1,100,minecraft:bookshelf,chisel:bookshelf-7,chisel:bookshelf-5,chisel:bookshelf-8,minecraft:bookshelf,chisel:bookshelf-7,chisel:bookshelf-5,chisel:bookshelf-8,chest-0-HARD,exnihilo:dust,exnihilo:dust
 rule12=0,95,chisel:fantasyblock-2,chisel:fantasyblock-2,chisel:fantasyblock-2,chisel:fantasyblock-2,chisel:fantasyblock-2,chisel:fantasyblock-2,chisel:fantasyblock-2,chisel:fantasyblock-1,chisel:fantasyblock-1,chisel:fantasyblock
 rule13=0,25,TConstruct:GlassBlock.StainedClear-3
-rule14=0,100,mob_spawner-0-EASY,mob_spawner-0-EASY,mob_spawner-0-EASY,mob_spawner-0-EASY,mob_spawner-0-EASY,mob_spawner-0-EASY,mob_spawner-0-HARD,mob_spawner-0-HARD,chest-0-MEDIUM,chest-0-TOWER,mob_spawner-0-PigZombie,mob_spawner-0-PigZombie,mob_spawner-0-Blaze
+rule14=0,100,mob_spawner-0-HARD,mob_spawner-0-HARD,mob_spawner-0-HARD,mob_spawner-0-HARD,mob_spawner-0-HARD,mob_spawner-0-HARD,mob_spawner-0-PigZombie,mob_spawner-0-PigZombie,mob_spawner-0-Enderman,mob_spawner-0-Blaze
 rule15=0,100,MineFactoryReloaded:stone,MineFactoryReloaded:stone,MineFactoryReloaded:stone,MineFactoryReloaded:stone,MineFactoryReloaded:stone,MineFactoryReloaded:stone,MineFactoryReloaded:stone,MineFactoryReloaded:stone,MineFactoryReloaded:stone,MineFactoryReloaded:stone-8,MineFactoryReloaded:stone-2
 rule16=0,99,PRESERVE
 

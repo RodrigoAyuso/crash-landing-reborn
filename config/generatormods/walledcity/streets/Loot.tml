@@ -16,29 +16,29 @@ make_end_towers=0
 make_buildings=1
 
 #default towers
-tower_rule=0,100,300
+tower_rule=0,100,PRESERVE
 default_tower_weight=0
-spawner_rule=0,100,330,330,330,316,316
-chest_rule=0,15,309,309,309,310
+spawner_rule=0,100,mob_spawner-0-Villager,mob_spawner-0-Villager,mob_spawner-0-Villager,mob_spawner-0-Ghast,mob_spawner-0-Ghast
+chest_rule=0,15,chest-0-EASY,chest-0-EASY,chest-0-EASY,chest-0-MEDIUM
 circular_probability=0.0
 square_min_height=0
 square_max_height=0
 square_min_width=5
 square_max_width=12
 square_roof_styles=Crenel
-square_roof_rule=0,100,300
+square_roof_rule=0,100,PRESERVE
 circular_tower_min_height=5
 circular_tower_max_height=18
 circular_tower_min_width=5
 circular_tower_max_width=12
 circular_tower_roof_styles=Dome
-circular_tower_roof_rule=0,80,2838-15
+circular_tower_roof_rule=0,80,chisel:tyrian-15
 
 #road block rules
-rule1=0,100,3134-2,3134-8
-rule2=0,100,3134-2,3134-8
-rule3=0,100,300
-rule4=0,60,2782
+rule1=0,100,MineFactoryReloaded:stone-2,MineFactoryReloaded:stone-8
+rule2=0,100,MineFactoryReloaded:stone-2,MineFactoryReloaded:stone-8
+rule3=0,100,PRESERVE
+rule4=0,60,chisel:road_line
 
 
 layer
